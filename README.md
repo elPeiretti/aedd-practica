@@ -55,8 +55,9 @@
 | [Geoposicionamiento](./parciales/parcial-1/papel/Geoposicionamiento.pdf) | [Hacker no Benigno](./parciales/parcial-2/papel/Hacker-no-Benigno.pdf) | [Vehículos Eléctricos](./parciales/parcial-3/papel/Vehiculos-electricos.pdf)
 | [Patentes-Mercosur](./parciales/parcial-1/papel/Patentes-Mercosur.pdf) ([solución](./parciales/parcial-1/papel/Patentes-Mercosur.cpp)) | [Secuencias de Nelson](./parciales/parcial-2/papel/Secuencias_de_Nelson.pdf) | [Localidades](./parciales/parcial-3/papel/Localidades.pdf)
 | [Amartizando](./parciales/parcial-1/papel/Amartizando.pdf) | [MatrizTecno](./parciales/parcial-2/papel/MatrizTecno.pdf) | [Enunciados de ejemplo](./parciales/parcial-3/papel/Enunciados-de-ejemplos.pdf)
-| [Entrenamientos](./parciales/parcial-1/papel/Entrenamientos.pdf) |
-| [Final de salto con garrocha](./parciales/parcial-1/papel/Final-de-salto-con-garrocha.pdf) |
+| [Entrenamientos](./parciales/parcial-1/papel/Entrenamientos.pdf) | [Patentes Mercosur: validación](./parciales/parcial-2/papel/Patentes-Mercosur-Validacion.pdf) |
+| [Final de salto con garrocha](./parciales/parcial-1/papel/Final-de-salto-con-garrocha.pdf) | [Patentes Mercosur: generación](./parciales/parcial-2/papel/Patentes-Mercosur-Generacion.pdf) |
+| | [Tablero Rojo y Azul](./parciales/parcial-2/papel/Tablero-Rojo-Azul.pdf) |
 
 ## Ejercicios de examen final
 | Sitio Juez | Papel | Teoría |
