@@ -158,8 +158,8 @@ void agregarElemento(int arr[], int &tl, int posicion, int elemento) {
         // elementos que se encuentran de la posicion en adelante
         // una posicion a la derecha
         // (primero hay que darle lugar al nuevo elemento)
-        for (int i=tl; i>=posicion; i--) {
-            arr[i+1] = arr[i];
+        for (int i=tl; i>posicion; i--) {
+            arr[i] = arr[i-1];
         }
         //luego hay que agregar el elemento
         arr[posicion] = elemento;
@@ -386,6 +386,7 @@ int buscarNumero(const int arr[], int tl, int num) {
     \begin{itemize}
         \item BubbleSort (ordenamiento burbuja)
         \item SelectionSort (ordenamiento por selección)
+        \item InsertionSort (ordenamiento por inserción)
         \item MergeSort
         \item Y más.... (que no los veremos)
     \end{itemize} 
@@ -396,6 +397,23 @@ int buscarNumero(const int arr[], int tl, int num) {
     \begin{center}
         \url{https://visualgo.net/en/sorting}
     \end{center}
+\end{frame}
+
+\begin{frame}{Ordenamiento: BubbleSort (idea)}
+    Recorremos el arreglo comparando cada par de elementos \alert{adyacentes}, e intercambiándolos si están desordenados.
+
+    \medskip
+
+    Luego de cada pasada, el mayor elemento que quedaba desordenado ``burbujea'' hasta el final. Repetimos las pasadas hasta que todo quede ordenado.
+
+    \medskip
+
+    \begin{tabular}{ll}
+        Inicial: & \texttt{[5, 3, 8, 1]} \\
+        Pasada 1: & \texttt{[3, 5, 1, \alert{8}]} \\
+        Pasada 2: & \texttt{[3, 1, \alert{5, 8}]} \\
+        Pasada 3: & \texttt{[\alert{1, 3, 5, 8}]} \\
+    \end{tabular}
 \end{frame}
 
 \begin{frame}[fragile]{Ordenamiento: BubbleSort}
@@ -420,6 +438,23 @@ void bubbleSort2(char arr[], int tam) {
     }
 }
 \end{lstlisting}
+\end{frame}
+
+\begin{frame}{Ordenamiento: SelectionSort (idea)}
+    Dividimos el arreglo en una parte \alert{ordenada} (a la izquierda, inicialmente vacía) y una parte \alert{desordenada} (a la derecha).
+
+    \medskip
+
+    En cada paso \alert{seleccionamos el menor} elemento de la parte desordenada y lo intercambiamos con el primero de esa parte. Así, la parte ordenada crece de a un elemento.
+
+    \medskip
+
+    \begin{tabular}{ll}
+        Inicial: & \texttt{[5, 3, 8, 1]} \\
+        Paso 1 (menor = 1): & \texttt{[\alert{1}, 3, 8, 5]} \\
+        Paso 2 (menor = 3): & \texttt{[\alert{1, 3}, 8, 5]} \\
+        Paso 3 (menor = 5): & \texttt{[\alert{1, 3, 5}, 8]} \\
+    \end{tabular}
 \end{frame}
 
 \begin{frame}[fragile]{Ordenamiento: SelectionSort}
@@ -448,6 +483,73 @@ void selectionSort2(int arr[], int tam) {
     }
 }
 \end{lstlisting}
+\end{frame}
+
+\begin{frame}{Ordenamiento: InsertionSort (idea)}
+    Es la forma en la que solemos ordenar las \alert{cartas en la mano}: tomamos los elementos de a uno y los \alert{insertamos} en su lugar dentro de la parte ya ordenada.
+
+    \medskip
+
+    Para hacerle lugar al elemento, desplazamos una posición a la derecha a todos los elementos ordenados que son mayores que él.
+
+    \medskip
+
+    \begin{tabular}{ll}
+        Inicial: & \texttt{[\alert{5}, 3, 8, 1]} \\
+        Insertar 3: & \texttt{[\alert{3, 5}, 8, 1]} \\
+        Insertar 8: & \texttt{[\alert{3, 5, 8}, 1]} \\
+        Insertar 1: & \texttt{[\alert{1, 3, 5, 8}]} \\
+    \end{tabular}
+\end{frame}
+
+\begin{frame}[fragile]{Ordenamiento: InsertionSort}
+\begin{lstlisting}[basicstyle=\tiny]
+// ordenar de menor a mayor
+void insertionSort(int arr[], int tam) {
+    for (int i = 1; i < tam; i++) {
+        int actual = arr[i];
+        int j = i - 1;
+        // desplazar a la derecha los elementos mayores que actual
+        while (j >= 0 && arr[j] > actual) {
+            arr[j + 1] = arr[j];
+            j--;
+        }
+        // insertar actual en el lugar que quedo libre
+        arr[j + 1] = actual;
+    }
+}
+
+// ordenar de mayor a menor
+void insertionSort2(int arr[], int tam) {
+    for (int i = 1; i < tam; i++) {
+        int actual = arr[i];
+        int j = i - 1;
+        while (j >= 0 && arr[j] < actual) {
+            arr[j + 1] = arr[j];
+            j--;
+        }
+        arr[j + 1] = actual;
+    }
+}
+\end{lstlisting}
+\end{frame}
+
+\begin{frame}{Ordenamiento: MergeSort (idea)}
+    Utiliza la estrategia \alert{divide y vencerás}:
+    \begin{enumerate}
+        \item \alert{Dividir} el arreglo a la mitad, recursivamente, hasta tener subarreglos de un elemento (que ya están ordenados).
+        \item \alert{Mezclar} (merge) de a pares los subarreglos ordenados, obteniendo cada vez un subarreglo ordenado más grande.
+    \end{enumerate}
+
+    \medskip
+
+    \begin{tabular}{ll}
+        Inicial: & \texttt{[5, 3, 8, 1]} \\
+        Dividir: & \texttt{[5, 3]\ \ [8, 1]} \\
+        Dividir: & \texttt{[5]\ \ [3]\ \ [8]\ \ [1]} \\
+        Mezclar: & \texttt{[\alert{3, 5}]\ \ [\alert{1, 8}]} \\
+        Mezclar: & \texttt{[\alert{1, 3, 5, 8}]} \\
+    \end{tabular}
 \end{frame}
 
 \begin{frame}[fragile]{Ordenamiento: MergeSort}
