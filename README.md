@@ -68,9 +68,9 @@
 | [OmegaUp - 7/4/21](./finales/sitio-juez/OmegaUp-07-04-2021.pdf) | [Examen final - 30/7/2019](./finales/papel/Final-30-7-2019.pdf) | [Teoría - 6/7/2022](./finales/teoria/Teoria-6-7-2022.pdf) |
 | [OmegaUp - 7/7/21](./finales/sitio-juez/OmegaUp-07-07-2021.pdf) | [Examen final - 18/2/2020](./finales/papel/Final-18-2-2020.pdf) | [Teoría - 14/9/2022](./finales/teoria/Teoria-14-9-2022.pdf) |
 | [OmegaUp - 28/7/21](./finales/sitio-juez/OmegaUp-28-07-2021.pdf) | [Examen final - 2/9/2020](./finales/papel/Final-2-9-2020.pdf) | [Teoría - 19/10/2022](./finales/teoria/Teoria-19-10-2022.pdf) |
-| [OmegaUp - 6/7/22](./finales/sitio-juez/OmegaUp-06-07-2022.pdf) | [Examen final - 7/10/2020](./finales/papel/Final-7-10-2020.pdf) | [Teoría - 14/12/2022](./finales/teoria/Teoria-14-12-2022.pdf) |
-| [OmegaUp - 14/12/22](./finales/sitio-juez/OmegaUp-14-12-2022.pdf) | [Decatlón Mixto - 24/7/2024](./finales/papel/Decatlon-Mixto-24-7-2024.pdf) |
-| [OmegaUp - 9/12/20](./finales/sitio-juez/OmegaUp-9-12-20.pdf) | [Examen final - 23/5/2022](./finales/papel/Final-23-5-2022.pdf) |
+| [OmegaUp - 14/12/22](./finales/sitio-juez/OmegaUp-14-12-2022.pdf) | [Examen final - 7/10/2020](./finales/papel/Final-7-10-2020.pdf) | [Teoría - 14/12/2022](./finales/teoria/Teoria-14-12-2022.pdf) |
+| [OmegaUp - 9/12/20](./finales/sitio-juez/OmegaUp-9-12-20.pdf) | [Decatlón Mixto - 24/7/2024](./finales/papel/Decatlon-Mixto-24-7-2024.pdf) |
+| | [Examen final - 23/5/2022](./finales/papel/Final-23-5-2022.pdf) |
 | | [Examen final - 6/7/2022](./finales/papel/Final-6-7-2022.pdf) |
 | | [Examen final - 14/9/2022](./finales/papel/Final-14-9-2022.pdf) |
 | | [Examen final - 19/10/2022](./finales/papel/Final-19-10-2022.pdf) |
