@@ -137,6 +137,87 @@ int main() {
     \includegraphics[width=\textwidth]{tamlogico.png}
 \end{frame}
 
+\begin{frame}[fragile]{Pasaje de un arreglo como parámetro}
+    Para recibir un arreglo en una función se escribe el \alert{tipo}, el \alert{nombre} y \alert{[]} (sin indicar el tamaño). Al llamar a la función se pasa \alert{solo el nombre} del arreglo.
+\begin{lstlisting}[basicstyle=\scriptsize]
+void mostrar(int arr[], int tl) {
+    for (int i=0; i<tl; i++)
+        cout << arr[i] << " ";
+    cout << endl;
+}
+
+int main() {
+    int numeros[100] = {4, 8, 15, 16, 23, 42};
+    int tl = 6;
+    mostrar(numeros, tl); // sin [] al llamar
+    return 0;
+}
+\end{lstlisting}
+    La función \alert{no conoce el tamaño} del arreglo: por eso siempre se pasa también el tamaño lógico como otro parámetro.
+\end{frame}
+
+\begin{frame}[fragile]{Pasaje de un arreglo como parámetro}
+    Los arreglos \alert{no se copian} al pasarlos a una función: la función trabaja sobre el arreglo original. Es decir, se comportan como un pasaje \alert{por referencia} (sin necesidad de usar \&).
+\begin{lstlisting}[basicstyle=\scriptsize]
+void duplicar(int arr[], int tl) {
+    for (int i=0; i<tl; i++)
+        arr[i] = arr[i] * 2; // modifica el arreglo original!
+}
+
+int main() {
+    int numeros[5] = {1, 2, 3, 4, 5};
+    duplicar(numeros, 5);
+    // ahora numeros = {2, 4, 6, 8, 10}
+    return 0;
+}
+\end{lstlisting}
+\end{frame}
+
+\begin{frame}[fragile]{Pasaje de un arreglo como parámetro}
+    Si la función \alert{no debe modificar} el arreglo, lo indicamos con \alert{const}. El compilador nos avisará si intentamos modificarlo por error.
+\begin{lstlisting}[basicstyle=\tiny]
+int sumar(const int arr[], int tl) {
+    int suma = 0;
+    for (int i=0; i<tl; i++)
+        suma += arr[i];
+    // arr[0] = 7; -> ERROR de compilacion
+    return suma;
+}
+\end{lstlisting}
+    Si la función \alert{cambia el tamaño lógico} (agrega o elimina elementos), el tamaño lógico sí debe pasarse por referencia:
+\begin{lstlisting}[basicstyle=\tiny]
+void cargar(int arr[], int &tl) {
+    int num;
+    tl = 0;
+    while (cin >> num) {
+        arr[tl] = num;
+        tl++;
+    }
+}
+\end{lstlisting}
+\end{frame}
+
+\begin{frame}[fragile]{Pasaje de un arreglo como parámetro}
+    Algunas cosas a tener en cuenta:
+    \begin{itemize}
+        \item Una función \alert{no puede retornar un arreglo}. Si necesitamos ``devolver'' un arreglo, lo recibimos como parámetro y lo completamos dentro de la función.
+        \item Para las matrices (arreglos de 2 dimensiones) sí hay que indicar la cantidad de columnas: \texttt{int m[][COLS]}. Lo veremos en la presentación de matrices.
+    \end{itemize}
+\begin{lstlisting}[basicstyle=\scriptsize]
+// "devuelve" en pares los elementos pares de arr
+void filtrarPares(const int arr[], int tl,
+                  int pares[], int &tlPares) {
+    tlPares = 0;
+    for (int i=0; i<tl; i++) {
+        if (arr[i] % 2 == 0) {
+            pares[tlPares] = arr[i];
+            tlPares++;
+        }
+    }
+}
+\end{lstlisting}
+\end{frame}
+
 \begin{frame}{Operaciones con arreglos}
     ¿Qué operaciones debemos saber realizar con los arreglos para aprobar AEDD?
     \begin{itemize}
