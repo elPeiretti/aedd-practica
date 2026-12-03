@@ -33,7 +33,7 @@
 | [Sistema de Tarifas de Envío](./parciales/parcial-1/sitio-juez/Tarifas-de-Envio.pdf) | [Cuadrados Impares](./parciales/parcial-2/sitio-juez/Cuadrados_Impares.pdf) | [Procesa Dos](./parciales/parcial-3/sitio-juez/2024-Enlazadas-2.pdf) |
 | [Índice de Masa Corporal](./parciales/parcial-1/sitio-juez/Indice-Masa-Corporal.pdf) ([solución](./parciales/parcial-1/sitio-juez/Indice-Masa-Corporal.cpp)) |  [Cuaternas Diagonal](./parciales/parcial-2/sitio-juez/Cuartetas_Diagonal.pdf) | [Ecuaciones](./parciales/parcial-3/sitio-juez/2024-Enlazadas-3.pdf) |
 | [FiltroNacci](./parciales/parcial-2/sitio-juez/FiltroNacci.pdf) | [El castigo de Aveam](https://omegaup.com/arena/problem/El-castigo-de-Aveam/) | [Procesamiento de Lista Enlazada](./parciales/parcial-3/sitio-juez/2025-Enlazadas-1.pdf) |
-| [MCDs Unitarios](./parciales/parcial-2/sitio-juez/MCDs-Unitarios.pdf) |
+| [MCDs Unitarios](./parciales/parcial-2/sitio-juez/MCDs-Unitarios.pdf) | [M Mayores y Mínimo](./parciales/parcial-2/sitio-juez/M-Mayores-y-Minimo.pdf) | [Borrado en Lista Enlazada 2](./parciales/parcial-3/sitio-juez/2024-Enlazadas-4.pdf) |
 | [Tiempo Veloz](./parciales/parcial-2/sitio-juez/Tiempo-Veloz.pdf) |
 | [Productoria Vocales](/parciales/parcial-2/sitio-juez/Productoria-Vocales.pdf) |
 | [Beecrowd 1094](https://judge.beecrowd.com/es/problems/view/1094) |
@@ -55,9 +55,11 @@
 | [Geoposicionamiento](./parciales/parcial-1/papel/Geoposicionamiento.pdf) | [Hacker no Benigno](./parciales/parcial-2/papel/Hacker-no-Benigno.pdf) | [Vehículos Eléctricos](./parciales/parcial-3/papel/Vehiculos-electricos.pdf)
 | [Patentes-Mercosur](./parciales/parcial-1/papel/Patentes-Mercosur.pdf) ([solución](./parciales/parcial-1/papel/Patentes-Mercosur.cpp)) | [Secuencias de Nelson](./parciales/parcial-2/papel/Secuencias_de_Nelson.pdf) | [Localidades](./parciales/parcial-3/papel/Localidades.pdf)
 | [Amartizando](./parciales/parcial-1/papel/Amartizando.pdf) | [MatrizTecno](./parciales/parcial-2/papel/MatrizTecno.pdf) | [Enunciados de ejemplo](./parciales/parcial-3/papel/Enunciados-de-ejemplos.pdf)
-| [Entrenamientos](./parciales/parcial-1/papel/Entrenamientos.pdf) | [Patentes Mercosur: validación](./parciales/parcial-2/papel/Patentes-Mercosur-Validacion.pdf) |
-| [Final de salto con garrocha](./parciales/parcial-1/papel/Final-de-salto-con-garrocha.pdf) | [Patentes Mercosur: generación](./parciales/parcial-2/papel/Patentes-Mercosur-Generacion.pdf) |
-| | [Tablero Rojo y Azul](./parciales/parcial-2/papel/Tablero-Rojo-Azul.pdf) |
+| [Entrenamientos](./parciales/parcial-1/papel/Entrenamientos.pdf) | [Patentes Mercosur: validación](./parciales/parcial-2/papel/Patentes-Mercosur-Validacion.pdf) | [Mundial Qatar 2022](./parciales/parcial-3/papel/Mundial-Qatar-2022.pdf) |
+| [Final de salto con garrocha](./parciales/parcial-1/papel/Final-de-salto-con-garrocha.pdf) | [Patentes Mercosur: generación](./parciales/parcial-2/papel/Patentes-Mercosur-Generacion.pdf) | [Asignaciones de empleados](./parciales/parcial-3/papel/Asignaciones.pdf) |
+| | [Tablero Rojo y Azul](./parciales/parcial-2/papel/Tablero-Rojo-Azul.pdf) | [Alumnos y TecnoMate](./parciales/parcial-3/papel/TecnoMate.pdf) |
+| | [Notas hackeadas](./parciales/parcial-2/papel/Notas-Hackeadas.pdf) | [Núcleos Poblacionales](./parciales/parcial-3/papel/Nucleos-Poblacionales.pdf) |
+| | | [RayoMacQueen](./parciales/parcial-3/papel/RayoMacQueen.pdf) |
 
 ## Ejercicios de examen final
 | Sitio Juez | Papel | Teoría |
@@ -66,9 +68,9 @@
 | [OmegaUp - 7/4/21](./finales/sitio-juez/OmegaUp-07-04-2021.pdf) | [Examen final - 30/7/2019](./finales/papel/Final-30-7-2019.pdf) | [Teoría - 6/7/2022](./finales/teoria/Teoria-6-7-2022.pdf) |
 | [OmegaUp - 7/7/21](./finales/sitio-juez/OmegaUp-07-07-2021.pdf) | [Examen final - 18/2/2020](./finales/papel/Final-18-2-2020.pdf) | [Teoría - 14/9/2022](./finales/teoria/Teoria-14-9-2022.pdf) |
 | [OmegaUp - 28/7/21](./finales/sitio-juez/OmegaUp-28-07-2021.pdf) | [Examen final - 2/9/2020](./finales/papel/Final-2-9-2020.pdf) | [Teoría - 19/10/2022](./finales/teoria/Teoria-19-10-2022.pdf) |
-| [OmegaUp - 6/7/22](./finales/sitio-juez/OmegaUp-06-07-2022.pdf) | [Examen final - 7/10/2020](./finales/papel/Final-7-10-2020.pdf) | [Teoría - 14/12/2022](./finales/teoria/Teoria-14-12-2022.pdf) |
-| [OmegaUp - 14/12/22](./finales/sitio-juez/OmegaUp-14-12-2022.pdf) | [Decatlón Mixto - 24/7/2024](./finales/papel/Decatlon-Mixto-24-7-2024.pdf) |
-| [OmegaUp - 9/12/20](./finales/sitio-juez/OmegaUp-9-12-20.pdf) | [Examen final - 23/5/2022](./finales/papel/Final-23-5-2022.pdf) |
+| [OmegaUp - 14/12/22](./finales/sitio-juez/OmegaUp-14-12-2022.pdf) | [Examen final - 7/10/2020](./finales/papel/Final-7-10-2020.pdf) | [Teoría - 14/12/2022](./finales/teoria/Teoria-14-12-2022.pdf) |
+| [OmegaUp - 9/12/20](./finales/sitio-juez/OmegaUp-9-12-20.pdf) | [Decatlón Mixto - 24/7/2024](./finales/papel/Decatlon-Mixto-24-7-2024.pdf) |
+| | [Examen final - 23/5/2022](./finales/papel/Final-23-5-2022.pdf) |
 | | [Examen final - 6/7/2022](./finales/papel/Final-6-7-2022.pdf) |
 | | [Examen final - 14/9/2022](./finales/papel/Final-14-9-2022.pdf) |
 | | [Examen final - 19/10/2022](./finales/papel/Final-19-10-2022.pdf) |
